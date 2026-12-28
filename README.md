@@ -64,7 +64,6 @@ Slicers filter the dashboard by category, customer location, month and order sta
 | File | Contents |
 |---|---|
 | [Amazon_Sales_Analysis.xlsx](Amazon_Sales_Analysis.xlsx) | Raw data, cleaned data, PivotTables and dashboard |
-| [Amazon_Sales_Performance_Analysis.pdf](Amazon_Sales_Performance_Analysis.pdf) | Project documentation |
-| `images/` | Images used in this README |
+| `image/` | Images used in this README |
 
 To use the dashboard, download the workbook and open it in desktop Excel.
